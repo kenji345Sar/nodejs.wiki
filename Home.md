@@ -1,4 +1,9 @@
 Welcome to the nodejs wiki!
+# Johnの起床シーケンス
+
+- JohnはAliceからの通信をtriggerに起床します
+- Johnは起床後、Bobに通知を送ります
+
 ```mermaid
 sequenceDiagram
     participant Alice
